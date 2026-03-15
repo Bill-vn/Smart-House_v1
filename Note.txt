@@ -1,0 +1,14 @@
+//FreeRTOS
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+
+vTaskDelay(CONFIG_BLINK_PERIOD/portTICK_PERIOD_MS)
+    input: số lượng tick cần nghỉ, 
+        CONFIG_BLINK_PERIOD (số giây cần delay (ms)), 
+        portTICK_PERIOD_MS (thời gian 1 tick (hz)) chỉnh trong Menuconfig
+
+xTaskCreate(ham, "name", bit, NULL, uu_tien, NULL);
+    nó là phần vùng cho hàm truyền vào input tong vùng rộng khoảng bit truyền vào
+    ưu tiên là khi bị quá tải thì nó thực hiện các tác vụ có mức độ ưu tiên cao hơn
+    tên để debug
+
